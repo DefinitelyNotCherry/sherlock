@@ -3,7 +3,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -43,5 +42,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
